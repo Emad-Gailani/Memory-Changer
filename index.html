@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Changer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>MemoryChanger</h1>
+      </header>
+
+      <div class="game-content">
+        <div class="difficulty">
+          <button class="difficulty-btn easy active">Easy</button>
+          <button class="difficulty-btn medium">Medium</button>
+          <button class="difficulty-btn hard">Hard</button>
+        </div>
+
+        <div class="game-board">
+          <!-- Cards will be generated here -->
+        </div>
+
+        <div class="game-info">
+          <div class="info-item">
+            <div class="info-label">Time</div>
+            <div class="info-value" id="timer">02:00</div>
+          </div>
+          <div class="info-item">
+            <div class="info-label">Attempts</div>
+            <div class="info-value" id="attempts">0</div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button class="control-btn" id="reset-btn">Reset Game</button>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
