@@ -114,12 +114,12 @@ const startTimer = () => {
 };
 
 const resetGame = () => {
-  clearInterval(timer); // توقف تایمر قبلی
+  clearInterval(timer); 
   flipped = [];
   matched = 0;
   usedAttempts = 0;
 
-  // بازنشانی زمان بر اساس سختی فعال
+
   const activeDifficulty = document.querySelector(".difficulty-btn.active")
     .classList[1];
   switch (activeDifficulty) {
@@ -137,10 +137,10 @@ const resetGame = () => {
       break;
   }
 
-  createBoard(); // بازسازی کارت‌ها
-  updateAttempts(); // به‌روزرسانی Attempts در UI
-  updateTimer(); // به‌روزرسانی Timer در UI
-  startTimer(); // شروع تایمر جدید
+  createBoard(); 
+  updateAttempts();
+  updateTimer(); 
+  startTimer();
 };
 
 const endGame = () => {
@@ -162,6 +162,6 @@ difficultyBtns.forEach((btn) =>
   btn.addEventListener("click", () => changeDifficulty(btn.classList[1]))
 );
 
-// شروع پیش‌فرض بدون فعال شدن تایمر
+
 setDifficulty("easy");
 createBoard();
